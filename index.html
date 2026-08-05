@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Morgan | Frontend Developer & Designer</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        @keyframes pulse-slow {
+            0%, 100% { opacity: 0.4; }
+            50% { opacity: 0.8; }
+        }
+        .animate-pulse-slow {
+            animation: pulse-slow 8s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+    </style>
+</head>
+<body class="bg-[#0B0F19] text-slate-100 font-sans antialiased selection:bg-indigo-500 selection:text-white min-h-screen flex flex-col justify-between overflow-x-hidden">
+
+    <!-- Header Navigation -->
+    <header class="w-full max-w-7xl mx-auto px-6 py-6 flex justify-between items-center relative z-10">
+        <div class="text-xl font-bold tracking-tight bg-gradient-to-r from-indigo-400 to-violet-400 bg-clip-text text-transparent">
+            am.dev
+        </div>
+        <nav class="hidden md:flex space-x-8 text-sm font-medium text-slate-400">
+            <a href="#work" class="hover:text-white transition-colors duration-200">Work</a>
+            <a href="#about" class="hover:text-white transition-colors duration-200">About</a>
+            <a href="#contact" class="hover:text-white transition-colors duration-200">Contact</a>
+        </nav>
+        <a href="#contact" class="text-sm font-medium border border-slate-800 hover:border-slate-700 rounded-full px-5 py-2.5 transition-all duration-200 bg-slate-900/50 backdrop-blur-sm">
+            Get in touch
+        </a>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="flex-grow flex items-center justify-center relative">
+        <!-- Dynamic Gradient Orbs -->
+        <div class="absolute inset-0 z-0 overflow-hidden pointer-events-none">
+            <div class="absolute top-[10%] left-[15%] w-[40vw] h-[40vw] rounded-full bg-indigo-900/15 blur-[120px] animate-pulse-slow"></div>
+            <div class="absolute bottom-[10%] right-[15%] w-[45vw] h-[45vw] rounded-full bg-violet-900/15 blur-[140px] animate-pulse-slow" style="animation-delay: 2s;"></div>
+        </div>
+
+        <section class="max-w-5xl mx-auto px-6 py-20 text-center relative z-10">
+            <!-- Availability Badge -->
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-indigo-500/30 bg-indigo-500/10 text-xs font-semibold text-indigo-300 mb-8 tracking-wide uppercase">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                <span class="w-2 h-2 rounded-full bg-emerald-500 absolute"></span>
+                Available for opportunities
+            </div>
+
+            <!-- Main Heading / Name -->
+            <h1 class="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-extrabold tracking-tight mb-6 leading-[1.1] text-slate-100">
+                Hi, I'm <span class="bg-gradient-to-r from-indigo-400 via-violet-400 to-fuchsia-400 bg-clip-text text-transparent">Alex Morgan</span>
+            </h1>
+
+            <!-- Tagline -->
+            <p class="text-lg sm:text-xl md:text-2xl text-slate-400 font-normal max-w-3xl mx-auto mb-10 leading-relaxed">
+                I craft high-performance, visually stunning, and accessible user interfaces that bring digital experiences to life.
+            </p>
+
+            <!-- Action Buttons (CTA) -->
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="#work" class="group relative px-8 py-4 w-full sm:w-auto text-sm font-semibold text-white bg-indigo-600 hover:bg-indigo-500 rounded-full transition-all duration-200 shadow-lg shadow-indigo-600/30 hover:shadow-indigo-600/50 flex items-center justify-center gap-2 overflow-hidden">
+                    <span>View My Work</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-4 h-4 transform group-hover:translate-x-1 transition-transform duration-200">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                    </svg>
+                </a>
+                <a href="#about" class="px-8 py-4 w-full sm:w-auto text-sm font-semibold text-slate-300 hover:text-white border border-slate-800 hover:border-slate-700 bg-slate-900/40 hover:bg-slate-900/80 rounded-full transition-all duration-200 backdrop-blur-sm">
+                    More About Me
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Space -->
+    <footer class="w-full max-w-7xl mx-auto px-6 py-8 text-center text-xs text-slate-600 z-10 border-t border-slate-900/60">
+        &copy; 2024 Alex Morgan. All rights reserved.
+    </footer>
+
+</body>
+</html>
